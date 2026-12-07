@@ -21,9 +21,9 @@ Von 2806 Statistikzeilen enthalten 2581 einen Wert und 225 NULL (beispielsweise 
 
 Exportierter Zeitraum: **2022-11-21 bis 2024-07-14**. 55 verschiedene Spiele liefern Detailereignisse. Keine Abruffehler im abgeschlossenen Lauf.
 
-**Reproduzierbarkeit:** 15 Tests bestanden. Ein erneuter Offline-Lauf hatte 0 Netzabrufe, 242 Cachetreffer und identische SHA-256-Prüfsummen für alle vier CSV-Dateien. Der persistente Bestand blieb bei 129 eindeutigen Spieler-Spiel-Beobachtungen. Kein Trainername aus den Quell-Spielverzeichnissen steht in der Spielerliste.
+**Reproduzierbarkeit:** 15 Tests bestanden. Ein erneuter Offline-Lauf hatte 0 Netzabrufe, 242 Cachetreffer und identische SHA-256-Prüfsummen für alle vier CSV-Dateien. Auch der anschließende inkrementelle Online-Lauf erzeugte dieselben CSVs: nur eine Anfrage zur Prüfung des Quell-Commits, 241 Cachetreffer. Der persistente Bestand blieb bei 129 eindeutigen Spieler-Spiel-Beobachtungen. Kein Trainername aus den Quell-Spielverzeichnissen steht in der Spielerliste.
 
-Quell-Commit: `4b73468fc5b0f1950f9f66fada70ad3a4f9327cb`. Prüfwerte: [validation.json](validation.json).
+Quell-Commit: `4b73468fc5b0f1950f9f66fada70ad3a4f9327cb`. Prüfwerte: [validation.json](validation.json). Auch die [GitHub-Tests](https://github.com/robinrobinrobin161/bayern-player-pipeline/actions/runs/47721740445) sind erfolgreich durchgelaufen.
 
 ## Konkrete Beispiele
 

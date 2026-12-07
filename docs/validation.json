@@ -13,5 +13,10 @@
   "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
   "trainer_names_in_players": 0,
   "stat_rows_with_numeric_value": 2581,
-  "stat_rows_null": 225
+  "stat_rows_null": 225,
+  "online_incremental_downloads": 1,
+  "online_incremental_cache_hits": 241,
+  "online_incremental_identical_csv_sha256": true,
+  "github_tests_status": "success",
+  "github_tests_run_url": "https://github.com/robinrobinrobin161/bayern-player-pipeline/actions/runs/47721740445"
 }
