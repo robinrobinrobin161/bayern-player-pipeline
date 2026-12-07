@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bayern-player-pipeline"
+version = "1.0.0"
+description = "Reproducible research pipeline for historical Bayern player event statistics"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+bayern-pipeline = "bayern_pipeline.__main__:main"
+bayern-demo = "bayern_pipeline.demo:main"
+
+[tool.setuptools.packages.find]
+include = ["bayern_pipeline*"]

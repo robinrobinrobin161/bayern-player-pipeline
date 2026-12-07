@@ -1,0 +1,17 @@
+{
+  "tests_passed": 15,
+  "offline_downloads": 0,
+  "offline_cache_hits": 242,
+  "identical_csv_sha256": true,
+  "csv_sha256": {
+    "players.csv": "42f0c0639cde80b49851dbc0d1c7091235094fd1e6b4b2c7ef34d89874b9ff1b",
+    "appearances.csv": "84f2653c71db08a729cd0d5349c27055578b972d1dc7de1e4ec4daac975f1b04",
+    "match_stats.csv": "fe0f8a3c3a1e1d8e9d9fc6645b50bfc0cd1aaf04a15b67d712e7cfaa63febed2",
+    "metric_dictionary.csv": "8268b464ef8fde5d0eec9bdb6d83b45eacb9d848b191d6c926b81668cf85cfbd"
+  },
+  "observation_rows": 129,
+  "source_commit": "4b73468fc5b0f1950f9f66fada70ad3a4f9327cb",
+  "trainer_names_in_players": 0,
+  "stat_rows_with_numeric_value": 2581,
+  "stat_rows_null": 225
+}

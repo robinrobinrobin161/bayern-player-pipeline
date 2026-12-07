@@ -1,0 +1,14 @@
+{
+  "source": "statsbomb-open-data",
+  "upstream_repository": "statsbomb/open-data",
+  "upstream_ref": "master",
+  "team_ids": [169],
+  "roster_competition_id": 9,
+  "roster_season_id": 281,
+  "history_competitions": [[9, 281], [55, 282], [223, 282], [43, 106]],
+  "window_size": 10,
+  "database": "data/pipeline.sqlite3",
+  "output_dir": "data/exports",
+  "request_interval_seconds": 1,
+  "max_requests": 400
+}
