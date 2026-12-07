@@ -1,0 +1,14 @@
+{
+  "tests_passed": 9,
+  "offline_csv_sha256_equal": true,
+  "csv_sha256": {
+    "appearances.csv": "343ef6ac9dd164eeaa23f760af8685b270e3bbc96b8216fabaaa91ff3f84e929",
+    "match_stats.csv": "a723809ff752f32134b3da8e2dddbb2056bb1d1cec04808b03d6eb037db9d09f",
+    "players.csv": "ce7b30e1880441e7d35df8a38376213a6a2e9ce03e1ada59ec4d491158f33b96"
+  },
+  "incremental_values_equal_to_full_fetch": true,
+  "foreign_keys_unique_keys_minutes_and_order_valid": true,
+  "initial_statistic_response_rows": 5863,
+  "incremental_statistic_response_rows": 187,
+  "numeric_statistic_rows": 12615
+}

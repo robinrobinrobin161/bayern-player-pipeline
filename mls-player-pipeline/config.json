@@ -1,0 +1,9 @@
+{
+  "team_id": "zeQZkL1MKw",
+  "team_name": "Inter Miami CF",
+  "cohort_season": "2026",
+  "window": 10,
+  "cache_ttl_hours": 24,
+  "request_interval_seconds": 2,
+  "max_requests": 40
+}
